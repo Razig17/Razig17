@@ -76,4 +76,4 @@
 
 ---
 
-<sub>Most of my production work lives in private client repositories. The public repos here are mainly earlier coursework from the ALX Software Engineering program.</sub>
+<sub>Most of my production work lives in private client repositories. The public repos here are mainly from my Software Engineering internship at ALX Africa (2023–2024).</sub>
