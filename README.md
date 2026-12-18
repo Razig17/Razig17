@@ -50,6 +50,11 @@
 - Designed AWS infrastructure for containerized workloads: VPC networking, IAM and security.
 - Deployed services on Amazon ECS with least-privilege IAM roles and policies.
 
+**Software Engineering Intern** · ALX Africa (Holberton Curriculum) · Remote · Oct 2023 – Nov 2024
+- Configured Linux environments with Nginx and HAProxy: web servers, reverse proxies, and load balancing.
+- Built CI/CD pipelines using Jenkins and configured infrastructure with Puppet for configuration management.
+- Developed backend and full-stack applications using Python, Django, Flask, and MySQL following RESTful principles.
+
 </details>
 
 ### Certifications
