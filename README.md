@@ -28,12 +28,12 @@
 
 ### Experience
 
-**Backend & DevOps Engineer** · Confidential · Riyadh · Sep 2026 – Present
+**Backend & DevOps Engineer** · CleanLife · Riyadh · Sep 2026 – Present
 - Designed and built disaster recovery automation in Ansible: any containerized server can be rebuilt from scratch, proven with full restores on fresh VMs.
 - Set up the backup strategy: encrypted, automated off-site backups with tiered retention, plus database backups held outside the primary cloud for a multi-cloud recovery path.
 - Built Grafana observability on Prometheus, Loki and Tempo, putting metrics, logs and traces in one place.
 
-**Cloud Engineer – OCI Partner Delivery** · QAST (Oracle Partner) · Riyadh · Remote · Oct 2025 – Present
+**Cloud Engineer – OCI Partner Delivery** · QAST (Oracle Partner) · Riyadh · Remote · Oct 2025 – Sep 2026
 - Oracle Partner engineer delivering OCI disaster recovery: worked with 3 clients across 100+ VMs and delivered 2.
 - Set up and troubleshot site-to-site VPNs with every client, and guided their teams on OCI services and iSCSI storage.
 - Built backup and DR proofs of concept on OCI with SEP sesam, Proxmox and Veeam. A deleted VM was fully restored from Object Storage in about 2 minutes.
@@ -42,7 +42,7 @@
   <summary>Freelance and earlier roles</summary>
   <br>
 
-**Backend Engineer (Freelance)** · Independent · Remote · Nov 2024 – Present
+**Backend Engineer (Freelance, part-time)** · Independent · Remote · Nov 2024 – Present
 - Shipped backend services for client products with Django, NestJS and REST APIs: authentication, orders, payments and multi-vendor flows, from build to production support.
 - Containerized client apps with Docker, ran their Linux servers behind Nginx, and handled production deployments and incidents.
 
